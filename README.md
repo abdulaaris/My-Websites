@@ -1,6 +1,6 @@
 # i-Fa Design — My Websites Portfolio
 
-A modern, responsive portfolio page showcasing 15 websites built by i-Fa Design.
+A modern, responsive portfolio page showcasing 15 websites (Professional v2: hero stats, category filters, search, WhatsApp footer) built by i-Fa Design.
 
 ## Live behaviour
 

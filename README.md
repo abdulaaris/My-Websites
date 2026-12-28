@@ -1,6 +1,6 @@
 # i-Fa Design — My Websites Portfolio
 
-A modern, responsive portfolio page showcasing 15 websites (Professional v2: hero stats, category filters, search, WhatsApp footer) built by i-Fa Design.
+A modern, responsive portfolio page showcasing 16 websites (Professional v2: hero stats, category filters, search, WhatsApp footer) built by i-Fa Design.
 
 ## Live behaviour
 
@@ -21,7 +21,7 @@ A modern, responsive portfolio page showcasing 15 websites (Professional v2: her
 
 To host it, upload `index.html` to any static host (for example Vercel, Netlify or GitHub Pages).
 
-## Websites included (15)
+## Websites included (16)
 
 | # | Website | Link |
 |---|---------|------|
@@ -41,6 +41,7 @@ To host it, upload `index.html` to any static host (for example Vercel, Netlify 
 | 13 | Cafe Corner | https://cafecor.vercel.app/ |
 | 14 | KanVarter | https://kanvarter.vercel.app/ |
 | 15 | iFa Sports Studio | https://ifasports.web.app/app/ |
+| 16 | iFa Drop | https://ifadrop.vercel.app/ |
 
 Note: iLmiFa has two portal links in a single card. The VociFa Render backend dashboard link from the bookmarks file is intentionally not included, as it is a backend admin link, not a public website.
 

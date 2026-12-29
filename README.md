@@ -41,7 +41,7 @@ To host it, upload `index.html` to any static host (for example Vercel, Netlify 
 | 13 | Cafe Corner | https://cafecor.vercel.app/ |
 | 14 | KanVarter | https://kanvarter.vercel.app/ |
 | 15 | iFa Sports Studio | https://ifasports.web.app/app/ |
-| 16 | iFa Drop | https://ifadrop.vercel.app/ |
+| 16 | DropiFa | https://dropifa.vercel.app/ |
 
 Note: iLmiFa has two portal links in a single card. The VociFa Render backend dashboard link from the bookmarks file is intentionally not included, as it is a backend admin link, not a public website.
 
